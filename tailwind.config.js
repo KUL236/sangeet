@@ -1,0 +1,1 @@
+export default {content:['./index.html','./src/**/*.{ts,tsx}'],theme:{extend:{colors:{bg:'#121212',side:'#1a1a1a',card:'#1f1f1f',brand:'#1ed760'},fontFamily:{sans:['Poppins','system-ui','sans-serif']}}}}
